@@ -5,7 +5,7 @@ export const faqs = [
     a: "Allow location access or choose your area from the location option at the top of the page. We then show doctors and clinics closest to you. You can also search by doctor name, speciality or condition, and filter by consultation type, speciality, gender and language.",
   },
   {
-    q: "Are the doctors on NearBy Doctors verified?",
+    q: "Are the doctors on Second Opinion verified?",
     a: "Registered doctors have a verified badge and their own profile with qualifications, experience, clinic details and fees. Other clinics come from Google Maps listings, where timings and fees are confirmed directly by the clinic.",
   },
   {
@@ -29,7 +29,7 @@ export const faqs = [
     a: "A second opinion lets you share your reports and get another specialist's view on your diagnosis or treatment plan before you take a decision.",
   },
   {
-    q: "I am a doctor. How can I join NearBy Doctors?",
+    q: "I am a doctor. How can I join Second Opinion?",
     a: "Use the Register as a doctor button on the home page or contact us. Our team will help you create your profile so patients near you can find your clinic.",
   },
   {

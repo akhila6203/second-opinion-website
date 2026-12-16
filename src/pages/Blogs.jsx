@@ -94,7 +94,7 @@ function BlogCard({ blog }) {
         
 <div className="mt-4 flex items-center justify-between gap-2 border-t border-slate-100 pt-3">
   <p className="min-w-0 text-xs font-semibold text-navy">
-    By {blog.doctorName || "Nearby Doctors Medical Team"}
+    By {blog.doctorName || "Second Opinion Medical Team"}
   </p>
 
   <Link

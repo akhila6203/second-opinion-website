@@ -322,7 +322,7 @@ export default function DoctorDetails() {
                   </span>
                 ) : (
                   <span className="rounded-full bg-brand-50 px-3 py-0.5 text-brand-800">
-                    New on NearBy Doctors
+                    New on Second Opinion
                   </span>
                 )}
 

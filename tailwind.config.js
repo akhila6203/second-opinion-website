@@ -15,7 +15,7 @@ export default {
         // Single font family for the whole website
         sans: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "sans-serif"]
       },
-      // Colors taken from the NearBy Doctors logo (green + navy)
+      // Colors taken from the Second Opinion logo (green + navy)
       colors: {
         // tailwind.config.js  ->  find your existing  brand: {...}  and  navy: ...  inside theme.extend.colors
 // and REPLACE only those two with the logo colors below (nothing else in the config changes).

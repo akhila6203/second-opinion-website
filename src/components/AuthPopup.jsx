@@ -17,7 +17,7 @@ import {
 import { useAuth } from "../context/AuthContext";
 import { specialities } from "../data/specialities";
 
-const LOGO = "/images/nearby-doctors-logo.png";
+const LOGO = "/images/nearby-doctors-logo.jpg";
 const LANGUAGES = ["English", "Telugu", "Hindi", "Urdu", "Tamil", "Kannada", "Malayalam"];
 
 /** Doctor registration steps. Add / remove a name here to change the number of steps (steps 0-3 below). */
@@ -426,7 +426,7 @@ export default function AuthPopup() {
       >
         {/* header */}
         <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3 sm:px-8">
-          <img src={LOGO} alt="NearBy Doctors" className="h-11 w-auto object-contain" />
+          <img src={LOGO} alt="Second Opinion" className="h-11 w-auto object-contain" />
           <button
             onClick={closeAuth}
             aria-label="Close"
@@ -750,7 +750,7 @@ export default function AuthPopup() {
                   </div>
 
                   <p className="text-center text-slate-600">
-                    {isSignup ? "Already have an account?" : "New to NearBy Doctors?"}{" "}
+                    {isSignup ? "Already have an account?" : "New to Second Opinion?"}{" "}
                     <button
                       type="button"
                       onClick={() => chooseTab(isSignup ? "login" : "signup")}
@@ -1207,7 +1207,7 @@ export default function AuthPopup() {
 //       >
 //         {/* header */}
 //         <div className="flex items-center justify-between border-b border-slate-100 px-5 py-3 sm:px-8">
-//           <img src={LOGO} alt="NearBy Doctors" className="h-11 w-auto object-contain" />
+//           <img src={LOGO} alt="Second Opinion" className="h-11 w-auto object-contain" />
 //           <button
 //             onClick={closeAuth}
 //             aria-label="Close"
@@ -1531,7 +1531,7 @@ export default function AuthPopup() {
 //                   </div>
 
 //                   <p className="text-center text-slate-600">
-//                     {isSignup ? "Already have an account?" : "New to NearBy Doctors?"}{" "}
+//                     {isSignup ? "Already have an account?" : "New to Second Opinion?"}{" "}
 //                     <button
 //                       type="button"
 //                       onClick={() => chooseTab(isSignup ? "login" : "signup")}

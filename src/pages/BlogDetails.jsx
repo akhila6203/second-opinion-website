@@ -63,7 +63,7 @@ const blog = blogData
               <CalendarDays size={17} /> {blog.date}
             </span> */}
             <span className="font-semibold text-navy">
-              By {blog.doctorName || "Nearby Doctors Medical Team"}
+              By {blog.doctorName || "Second Opinion Medical Team"}
             </span>
           </div>
 

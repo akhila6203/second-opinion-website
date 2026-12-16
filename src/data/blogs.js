@@ -470,7 +470,7 @@ export const getDoctorBlogPosts = (doctors = [], limit = 4) => {
 
     return {
       ...blog,
-      doctorName: matchingDoctor?.name || "Nearby Doctors Medical Team",
+      doctorName: matchingDoctor?.name || "Second Opinion Medical Team",
       doctorId: matchingDoctor?.id || null,
     };
   });

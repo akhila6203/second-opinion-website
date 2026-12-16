@@ -168,7 +168,7 @@ useEffect(() => {
               <MapPin size={21} className="text-brand-700" />
 
               <span className="text-xs font-bold uppercase tracking-wider text-brand-700">
-                NearBy Doctors
+                Second Opinion
               </span>
             </div>
 
@@ -404,7 +404,7 @@ useEffect(() => {
           />
 
           <p className="text-xs leading-6 text-slate-600 sm:text-sm">
-            Select your area or pincode to find nearby doctors.
+            Select your area or pincode to find Second Opinion.
             You can change your location anytime to explore
             doctors in another city.
           </p>
