@@ -1,9 +1,9 @@
 export const site = {
   name: "Second Opinion",
-  phone: "+91 98765 43210",
-  phoneHref: "tel:+919876543210",
-  whatsapp: "919876543210", // country code + number, no + or spaces
-  whatsappHref: "https://wa.me/919876543210?text=Hello%20NearBy%20Doctors%2C%20I%20need%20help%20with%20an%20appointment.",
+  phone: "+91 9999999999",
+  phoneHref: "tel:+919999999999",
+  whatsapp: "919999999999", // country code + number, no + or spaces
+  whatsappHref: "https://wa.me/919999999999?text=Hello%20NearBy%20Doctors%2C%20I%20need%20help%20with%20an%20appointment.",
   email: "support@secondopinions.com",
   address: "Plot No. 36, Badangpet, Hyderabad, Telangana 500058",
   hours: "Mon - Sat: 9:00 AM - 8:00 PM",
